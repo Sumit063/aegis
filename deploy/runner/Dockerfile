@@ -1,6 +1,6 @@
 # Self-hosted GitHub Actions runner for the deploy job: the official runner image plus the
 # Docker Compose plugin. Connects outbound to GitHub only; no inbound ports.
-FROM ghcr.io/actions/actions-runner:2.338.2
+FROM ghcr.io/actions/actions-runner:2.339.0
 
 USER root
 ARG COMPOSE_VERSION=v5.6.1
